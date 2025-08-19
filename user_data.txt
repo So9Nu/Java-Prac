@@ -1,0 +1,6 @@
+First Name: boy
+Last Name: sinny
+Phone: 9821297610
+Gender: Male
+Date of Birth: 1 Jan 1995
+Address: mahagadhimai
